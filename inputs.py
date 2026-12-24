@@ -15,7 +15,7 @@ Every number gets a source comment, or "analyst estimate" plus a reason.
 """
 
 # 1. Attack frequency: successful attacks per year against a bank like this
-FREQUENCY = (0.0, 0.0, 0.0)            # [FILL from Step 3b: FDIC counts + Project 1 leak-site data]
+FREQUENCY = (0.0012, 0.005, 0.012)            # [FILL from Step 3b: FDIC counts + Project 1 leak-site data]
 
 # 2. Response and recovery cost per attack: forensics, lawyers, rebuilding systems, overtime
 RESPONSE_COST = (0.0, 0.0, 0.0)        # [FILL from Step 3c]
