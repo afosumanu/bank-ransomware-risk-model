@@ -222,3 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 data/us_financial_claims.csv
+data/raw/
+data/processed/
+data/*.db
